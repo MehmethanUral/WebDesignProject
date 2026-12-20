@@ -1,0 +1,17 @@
+# Dependencies and build output (recreated by npm install / mvn)
+node_modules/
+dist/
+target/
+
+# Secrets: never sent to GitHub or ALMS
+firebase-service-account.json
+.env
+
+# System / editor files and the submission ZIP
+.DS_Store
+.idea/
+.vscode/
+*.zip
+
+# The report goes to ALMS only, not to GitHub
+Report.pdf
