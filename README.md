@@ -44,3 +44,6 @@ The user interface is in Turkish.
    ```
 5. Open http://localhost:5173 in the browser. A user who signs in as `admin@ayrac.com` becomes admin
    (`application.properties` > `app.admin-emails`).
+
+## Report
+The project report is submitted separately through ALMS and is not included in this repository.
